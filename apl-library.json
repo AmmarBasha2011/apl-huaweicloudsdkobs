@@ -1,20 +1,20 @@
 {
-  "name": "huaweicloudsdkobs",
-  "package": "huaweicloudsdkobs",
-  "version": "1.0.0",
-  "title": "مكتبة huaweicloudsdkobs — مكتبة huaweicloudsdkobs للغة APL للغة APL",
-  "description": "مكتبة huaweicloudsdkobs للغة APL. كلمات عربية للغة APL تلف حزمة huaweicloudsdkobs.",
-  "entry": "huaweicloudsdkobs_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "huaweicloudsdkobs"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "huaweicloudsdkobs"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-huaweicloudsdkobs"
+ "name": "huaweicloudsdkobs",
+ "package": "huaweicloudsdkobs",
+ "version": "1.0.0",
+ "title": "مكتبة huaweicloudsdkobs للغة APL",
+ "description": "مكتبة huaweicloudsdkobs للغة APL. كلمات عربية للغة APL تلف حزمة huaweicloudsdkobs.",
+ "entry": "huaweicloudsdkobs_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "huaweicloudsdkobs"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "huaweicloudsdkobs"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-huaweicloudsdkobs"
 }
