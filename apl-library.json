@@ -3,7 +3,7 @@
  "package": "huaweicloudsdkobs",
  "version": "1.0.0",
  "title": "مكتبة huaweicloudsdkobs للغة APL",
- "description": "مكتبة huaweicloudsdkobs للغة APL. كلمات عربية للغة APL تلف حزمة huaweicloudsdkobs.",
+ "description": "تخزين الكائنات السحابي OBS من هواوي بأسماء عربية: إنشاء الحاويات والمناطق.",
  "entry": "huaweicloudsdkobs_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
